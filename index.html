@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nikubon | Cyber Neon Link</title>
+    <style>
+        /* 基礎背景：更黑、更純粹，為了突顯霓虹光 */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #050505;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 50px 20px;
+            overflow-x: hidden;
+        }
+
+        /* 背景星空層保持 */
+        .stars-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: radial-gradient(ellipse at bottom, #0d1d31 0%, #000 100%);
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: twinkle var(--duration) infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.8; }
+        }
+
+        /* 內容容器：更透明，增加科技感 */
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.02);
+            padding: 40px 30px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 0 60px rgba(255, 0, 255, 0.1);
+        }
+
+        /* 大頭貼：強烈紅光 */
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #ff0055;
+            box-shadow: 0 0 20px #ff0055, inset 0 0 10px #ff0055;
+            margin-bottom: 25px;
+            object-fit: cover;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px #ff0055; }
+            50% { transform: scale(1.05); box-shadow: 0 0 40px #ff0055; }
+            100% { transform: scale(1); box-shadow: 0 0 20px #ff0055; }
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin: 10px 0;
+            letter-spacing: 6px;
+            background: linear-gradient(to right, #fff, #ff0055, #7000ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        /* --- 夜店霓虹按鈕 --- */
+        .link-card {
+            display: block;
+            background: rgba(0, 0, 0, 0.6);
+            border: 2px solid #7000ff;
+            padding: 18px;
+            margin-bottom: 22px;
+            border-radius: 50px; /* 膠囊型按鈕更像夜店風 */
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            position: relative;
+            box-shadow: 0 0 10px rgba(112, 0, 255, 0.4);
+        }
+
+        /* 懸浮效果：變換色彩＋強烈噴發的光暈 */
+        .link-card:hover {
+            transform: scale(1.08) rotate(-1deg);
+            background: #7000ff;
+            color: #fff;
+            border-color: #00f2ff;
+            box-shadow: 0 0 30px #7000ff, 0 0 60px #00f2ff;
+            text-shadow: 0 0 10px #fff;
+        }
+
+        /* 不同按鈕給予不同的霓虹色 */
+        .link-card:nth-child(2) { border-color: #ff0055; box-shadow: 0 0 10px rgba(255, 0, 85, 0.4); }
+        .link-card:nth-child(2):hover { background: #ff0055; box-shadow: 0 0 30px #ff0055, 0 0 60px #ff7700; }
+
+        .link-card:nth-child(3) { border-color: #00f2ff; box-shadow: 0 0 10px rgba(0, 242, 255, 0.4); }
+        .link-card:nth-child(3):hover { background: #00f2ff; color: #000; box-shadow: 0 0 30px #00f2ff, 0 0 60px #7000ff; }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.7rem;
+            color: #444;
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="stars-container" id="starField"></div>
+
+    <div class="container">
+        <img src="avatar.png" alt="nikubon" class="profile-img">
+
+        <h1>NIKUBON</h1>
+        <div class="subtitle">
+            🔞 Extreme-fetish big-breasted loli illustrator from a certain tiny eastern island, presently producing an RPG Maker MV porn game🔞        </div>
+
+        <div class="links-container">
+            <a href="https://fantia.jp/fanclubs/546854" class="link-card" target="_blank">🛸 Fantia BASE</a>
+            <a href="https://x.com/sss980405" class="link-card" target="_blank">🛰️ X / Twitter</a>
+            <a href="https://bsky.app/profile/niku-bon.bsky.social" class="link-card" target="_blank">🦋 Bluesky</a>
+            <a href="https://drive.google.com/file/d/15dVOX9eLemtc52MwIX5CS0ie09_cp28t/view?usp=drive_link" class="link-card" target="_blank">👾 Download RPG</a>
+        </div>
+
+        <footer>2025 nikubon</footer>
+    </div>
+
+    <script>
+        const container = document.getElementById('starField');
+        for (let i = 0; i < 80; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            const size = Math.random() * 2 + 'px';
+            star.style.width = size;
+            star.style.height = size;
+            star.style.top = Math.random() * 100 + '%';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.setProperty('--duration', Math.random() * 3 + 2 + 's');
+            container.appendChild(star);
+        }
+    </script>
+
+</body>
+</html>
